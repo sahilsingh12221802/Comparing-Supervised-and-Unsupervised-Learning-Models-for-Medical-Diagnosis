@@ -1,0 +1,218 @@
+{
+  "diabetes": [
+    {
+      "model": "DecisionTree",
+      "accuracy": 0.7922077922077922,
+      "precision": 0.6964285714285714,
+      "recall": 0.7222222222222222,
+      "f1": 0.7090909090909091,
+      "roc_auc": 0.782685185185185,
+      "auprc": 0.6092759248107115,
+      "train_time_sec": 0.27402210235595703,
+      "best_params": {
+        "clf__criterion": "entropy",
+        "clf__max_depth": 5,
+        "clf__min_samples_split": 2
+      }
+    },
+    {
+      "model": "RandomForest",
+      "accuracy": 0.7467532467532467,
+      "precision": 0.6530612244897959,
+      "recall": 0.5925925925925926,
+      "f1": 0.6213592233009708,
+      "roc_auc": 0.8160185185185185,
+      "auprc": 0.7017666983194126,
+      "train_time_sec": 4.225053071975708,
+      "best_params": {
+        "clf__max_depth": 20,
+        "clf__max_features": "sqrt",
+        "clf__n_estimators": 200
+      }
+    },
+    {
+      "model": "KNN",
+      "accuracy": 0.7467532467532467,
+      "precision": 0.6595744680851063,
+      "recall": 0.5740740740740741,
+      "f1": 0.6138613861386139,
+      "roc_auc": 0.7736111111111111,
+      "auprc": 0.639510607595714,
+      "train_time_sec": 0.17784500122070312,
+      "best_params": {
+        "clf__metric": "euclidean",
+        "clf__n_neighbors": 7,
+        "clf__weights": "uniform"
+      }
+    },
+    {
+      "model": "NaiveBayes",
+      "accuracy": 0.7077922077922078,
+      "precision": 0.5737704918032787,
+      "recall": 0.6481481481481481,
+      "f1": 0.6086956521739131,
+      "roc_auc": 0.7727777777777778,
+      "auprc": 0.6074226131268865,
+      "train_time_sec": 0.040801048278808594,
+      "best_params": {
+        "clf__var_smoothing": 1e-09
+      }
+    },
+    {
+      "model": "MLP",
+      "accuracy": 0.7272727272727273,
+      "precision": 0.6153846153846154,
+      "recall": 0.5925925925925926,
+      "f1": 0.6037735849056604,
+      "roc_auc": 0.8122222222222222,
+      "auprc": 0.6639078855402951,
+      "train_time_sec": 10.367796182632446,
+      "best_params": {
+        "clf__batch_size": 32,
+        "clf__hidden_layer_sizes": [
+          64,
+          32
+        ],
+        "clf__learning_rate_init": 0.0001
+      }
+    },
+    {
+      "model": "SVM",
+      "accuracy": 0.7207792207792207,
+      "precision": 0.6222222222222222,
+      "recall": 0.5185185185185185,
+      "f1": 0.5656565656565656,
+      "roc_auc": 0.8280555555555555,
+      "auprc": 0.7044841428172605,
+      "train_time_sec": 0.6086938381195068,
+      "best_params": {
+        "clf__C": 1,
+        "clf__gamma": "scale",
+        "clf__kernel": "linear"
+      }
+    },
+    {
+      "model": "LogisticRegression",
+      "accuracy": 0.7142857142857143,
+      "precision": 0.6086956521739131,
+      "recall": 0.5185185185185185,
+      "f1": 0.56,
+      "roc_auc": 0.8229629629629629,
+      "auprc": 0.6922804772647576,
+      "train_time_sec": 1.6985101699829102,
+      "best_params": {
+        "clf__C": 1,
+        "clf__penalty": "l2",
+        "clf__solver": "lbfgs"
+      }
+    }
+  ],
+  "heart": [
+    {
+      "model": "RandomForest",
+      "accuracy": 0.9016393442622951,
+      "precision": 0.84375,
+      "recall": 0.9642857142857143,
+      "f1": 0.9,
+      "roc_auc": 0.9550865800865801,
+      "auprc": 0.9358297417140504,
+      "train_time_sec": 3.198056936264038,
+      "best_params": {
+        "clf__max_depth": null,
+        "clf__max_features": "sqrt",
+        "clf__n_estimators": 200
+      }
+    },
+    {
+      "model": "LogisticRegression",
+      "accuracy": 0.8852459016393442,
+      "precision": 0.8620689655172413,
+      "recall": 0.8928571428571429,
+      "f1": 0.8771929824561403,
+      "roc_auc": 0.961038961038961,
+      "auprc": 0.9490667280204662,
+      "train_time_sec": 0.19261598587036133,
+      "best_params": {
+        "clf__C": 0.01,
+        "clf__penalty": "l2",
+        "clf__solver": "lbfgs"
+      }
+    },
+    {
+      "model": "NaiveBayes",
+      "accuracy": 0.8688524590163934,
+      "precision": 0.7941176470588235,
+      "recall": 0.9642857142857143,
+      "f1": 0.8709677419354839,
+      "roc_auc": 0.9523809523809523,
+      "auprc": 0.929012002555621,
+      "train_time_sec": 0.05321192741394043,
+      "best_params": {
+        "clf__var_smoothing": 1e-09
+      }
+    },
+    {
+      "model": "MLP",
+      "accuracy": 0.8688524590163934,
+      "precision": 0.8125,
+      "recall": 0.9285714285714286,
+      "f1": 0.8666666666666667,
+      "roc_auc": 0.9556277056277056,
+      "auprc": 0.9403356381926715,
+      "train_time_sec": 4.138822078704834,
+      "best_params": {
+        "clf__batch_size": 64,
+        "clf__hidden_layer_sizes": [
+          64
+        ],
+        "clf__learning_rate_init": 0.0001
+      }
+    },
+    {
+      "model": "DecisionTree",
+      "accuracy": 0.8688524590163934,
+      "precision": 0.8571428571428571,
+      "recall": 0.8571428571428571,
+      "f1": 0.8571428571428571,
+      "roc_auc": 0.8712121212121212,
+      "auprc": 0.8085703133712501,
+      "train_time_sec": 0.22144603729248047,
+      "best_params": {
+        "clf__criterion": "gini",
+        "clf__max_depth": 3,
+        "clf__min_samples_split": 2
+      }
+    },
+    {
+      "model": "KNN",
+      "accuracy": 0.8524590163934426,
+      "precision": 0.8064516129032258,
+      "recall": 0.8928571428571429,
+      "f1": 0.847457627118644,
+      "roc_auc": 0.9107142857142857,
+      "auprc": 0.8396391914537076,
+      "train_time_sec": 0.1686079502105713,
+      "best_params": {
+        "clf__metric": "manhattan",
+        "clf__n_neighbors": 3,
+        "clf__weights": "uniform"
+      }
+    },
+    {
+      "model": "SVM",
+      "accuracy": 0.8524590163934426,
+      "precision": 0.8275862068965517,
+      "recall": 0.8571428571428571,
+      "f1": 0.8421052631578947,
+      "roc_auc": 0.9393939393939394,
+      "auprc": 0.9075380714406707,
+      "train_time_sec": 0.26792073249816895,
+      "best_params": {
+        "clf__C": 1,
+        "clf__gamma": 0.01,
+        "clf__kernel": "rbf"
+      }
+    }
+  ],
+  "outputs_dir": "/Users/sahilsingh/Desktop/Research Paper/outputs"
+}
